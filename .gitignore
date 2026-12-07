@@ -9,3 +9,6 @@ dist/
 
 # 日志文件（体积大且无版本意义）
 *.log
+
+# simpleson 优化实验：A/B 对比用的原始库副本，由 .bak 还原生成，不入库
+simpleson-lab/simpleson_orig_src/
