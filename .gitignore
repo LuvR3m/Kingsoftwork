@@ -3,6 +3,12 @@ node_modules/
 
 # 构建产物（可通过重新构建生成）
 dist/
+build/
+*.obj
+*.exe
+*.pdb
+*.ilk
+*.log
 
 # 环境变量文件（可能包含密钥，禁止提交）
 .env
